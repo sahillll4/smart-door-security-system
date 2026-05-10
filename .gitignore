@@ -1,0 +1,9 @@
+.env
+temp/
+known_faces/
+__pycache__/
+*.pyc
+temp/
+known_faces/
+test.jpg
+test.jpg
