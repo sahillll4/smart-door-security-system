@@ -176,7 +176,7 @@ smart-door/
 
 **Saharsh Saraf** — [GitHub](https://github.com/saharshsaraf03)
 
-**Sahil Lahane**
+**Sahil Lahane**  — [GitHub](https://github.com/sahillll4)
 
 **Mentor:** Dr. Pooja Gundewar
 
